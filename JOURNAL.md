@@ -15,3 +15,8 @@ So after setting up the original journal entry and the Github repository, I want
 **Total time spent: 0.5h**
 <img width="895" height="736" alt="Screenshot 2026-12-28 190138" src="https://github.com/user-attachments/assets/4b191603-6db0-4755-941a-9c751f1cee7a" />
 <img width="710" height="693" alt="Screenshot 2026-12-28 190155" src="https://github.com/user-attachments/assets/b2237845-c914-4c8a-b527-d1d99eb6fd03" />
+
+# December 28, 2026- Full CAD Assembly (0.5 Hour)
+Alright I wanted to work on one last thing today and I decided to finish my CAD Assembly for the chassis part of it. I went into the assembly and started to attach the parts into one complete assembly. I first had a problem, the baseplate was standing upright while the other two were flat. I tried to just turn it around but it was not working so I looked back at the original part and realized there was an extra transform that was the cause of this problem. I ended up deleting it and the problem was fixed. Everything after that was mostly smooth sailing and I managed to use a fastened mate tool which I learned connects one part to another. The last problem arose here, after I used my fastened mate tool it seemed to be stuck in the position. I went around this by using a fastened mate to put the parts flushed against each other then I deleted it so I could freely move the part that has been moved to the correct position. After all of that was done I had finished my first part assembly!
+**Total time spent: 0.5h**
+<img width="905" height="541" alt="Screenshot 2026-12-28 200028" src="https://github.com/user-attachments/assets/f66c0ffa-ca8e-4fbf-9636-d6706fcb72f1" />
