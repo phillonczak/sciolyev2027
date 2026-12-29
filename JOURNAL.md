@@ -1,15 +1,12 @@
 ---
 title: "Science Olympiad 2027 Electric Vehicle Build Journal"
 github: "https://github.com/phillonczak/sciolyev2027"
-description: "Scioly Electric Vehicle to move forward and push a bottle, then come back to starting point."
+description: "I will build a Scioly Electric Vehicle to move forward and push a bottle, then come back to the starting point."
 created_at: "2026-12-28"
 ---
 
 # December 28, 2026- Project Setup and CAD (2.5 hours)
-  Created Github repository.
-  Inventoried parts available: Arduino Nano ESP32, Motor driver boards, 6"x8"x1/4" wooden chassis, 4x motor brackets, jumper wires, VEX V5 structural pieces.
-  Modeled a 6"x8"x1/4" baseplate in Onshape with 8 mounting holes for the motor brackets. (while experimenting with Onshape software)
-  Next step: finish onshape assembly and billing list part search.
+Ok hi! This is my first time working on this and I have to really learn and lock in. I set up my Github repository after some struggle but I succeeded with help from the guide. Then, I checked which parts I had on hand and I ended up with this list: Arduino Nano ESP32, Motor driver boards, 6"x8"x1/4" wooden chassis, 4x motor brackets, jumper wires, VEX V5 structural pieces (There are a few more but these are the main hitters). I then hopped into Onshape for the first time and looked at the Onshape guide and practiced to get some knowledge on how to use the software. I ended up modeling a simple chassis board with some struggles and added some mounting holes for the motor brackets. This session was more preparation for my upcoming sessions in Onshape but I still got a decent start and a little boost to set off this project.
 **Total time spent: 2.5h**
 <img width="839" height="728" alt="Screenshot 2026-12-28 154205" src="https://github.com/user-attachments/assets/8d9fcb22-d555-43da-9d92-9156da879439" />
 
