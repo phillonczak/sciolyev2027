@@ -8,6 +8,9 @@ First you connect the 8xAA battery pack to the board, that provides power to the
 
 Currently, the firmware only operates the motor driver and start button to test, this is just a starting look at the firmware. The display, joystick, and wheel encoders will all be added after the physical assembly is completed.
 
+## Onshape Document Link
+https://cad.onshape.com/documents/4c4a1247ca5f83708387f046/w/a2a80279b00ee730818dd3b4/e/068dd84cf2e3b513f9b65d2e?renderMode=0&uiState=6b3466385748e73ee09a9edc
+
 ## Pictures
 
 ### 3D CAD Assembly
