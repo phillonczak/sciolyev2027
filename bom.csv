@@ -1,7 +1,7 @@
 Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
 Arduino Nano ESP32,Part,1,0.00,0.00,,,Already own,On hand
 TB6612FNG dual motor driver,Part,1,0.00,0.00,,,Already own,On hand
-Custom 2-layer carrier PCB (5 pcs 77 x 106 mm),PCB,1,8.00,11.30,https://jlcpcb.com,JLCPCB,Grant,
+Custom 2-layer carrier PCB (5 pcs 77 x 106 mm),PCB,1,8.00,5.30,https://jlcpcb.com,JLCPCB,Grant,With coupons and cheaper shipping
 OCR 20PCS 2.54 mm 40-pin male/female headers,Part,1,7.49,7.49,https://www.amazon.com/clp/B01MQ48T2V?lv=shuf&channelId=-1,Amazon,Grant,
 Yellow TT gearbox motors,Part,4,0.00,0.00,,,Already own,On hand
 TT motor L-brackets + M3 screws,Part,4,0.00,0.00,,,Already own,On hand
@@ -13,4 +13,4 @@ Teyleten Robot KY-023 XY joystick module (5 pcs),Part,1,9.99,9.99,https://www.am
 LIDUOLE 245Pcs momentary tactile push button kit,Part,1,9.99,9.99,https://www.amazon.com/clp/B0H6PMFBVD?lv=shuf&channelId=-1,Amazon,Grant,
 Wood baseplate + VEX V5 front bottle pusher,Part,1,0.00,0.00,,,Already own,On hand
 Disc Encoders,Part,1,6.97,6.97,https://www.amazon.com/dp/B0DZCMJ96S?plpRedirect=mhFallback&ref=clp_hp_h_pc,Amazon,Grant,
-Total,,,,66.10,,,,
+Total,,,,60.10,,,,
