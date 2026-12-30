@@ -31,22 +31,25 @@ https://cad.onshape.com/documents/4c4a1247ca5f83708387f046/w/a2a80279b00ee730818
 
 
 
-| Part | Qty | Unit Price | Total | Link |
-| --- | --- | --- | --- | --- |
-| Arduino Nano ESP32 | 1 | $0.00 | $0.00 | On hand |
-| TB6612FNG dual motor driver | 1 | $0.00 | $0.00 | On hand |
-| Custom 2-layer carrier PCB (5 pcs, 77 x 106 mm) | 1 order | $8.00 | $11.30 (incl. $3.30 shipping) | [JLCPCB](https://jlcpcb.com) |
-| OCR 20PCS 2.54 mm 40-pin male/female headers | 1 pack | $7.49 | $7.49 | [Amazon](https://www.amazon.com/2-54mm-Breakaway-Female-Connector-Arduino/dp/B01MQ48T2V) |
-| Yellow TT gearbox motors | 4 | $0.00 | $0.00 | On hand |
-| TT motor L-brackets + M3 screws | 4 | $0.00 | $0.00 | On hand |
-| Wheels (~65 mm) | 4 | $0.00 | $0.00 | On hand |
-| 8x AA battery holder + power switch | 1 | $0.00 | $0.00 | On hand |
-| MusRock 6Pcs LM393 slot speed sensor modules | 1 pack | $8.37 | $8.37 | [Amazon](https://www.amazon.com/Optocoupler-Comparator-Detection-Counting-Arduino/dp/B0GXF5SLBJ) |
-| Kiro&Seeu 0.96 in 128x64 SSD1306 I2C OLED | 1 | $11.99 | $11.99 | [Amazon](https://www.amazon.com/Kiro-Seeu-Compatible-Raspberry-96OLED-MD-1pcs/dp/B099KQMBZ2) |
-| Teyleten Robot KY-023 XY joystick module (5 pcs) | 1 pack | $9.99 | $9.99 | [Amazon](https://www.amazon.com/Teyleten-Robot-Dual-axis-Controller-Raspberry/dp/B0CPFDKWZF) |
-| LIDUOLE 245Pcs momentary tactile push button kit | 1 kit | $9.99 | $9.99 | [Amazon](https://www.amazon.com/LIDUOLE-26Values-Momentary-Pushbutton-Microswitches/dp/B0H6PMFBVD) |
-| Wood baseplate + VEX V5 front bottle pusher | 1 set | $0.00 | $0.00 | On hand |
-| **Total** | | | **$59.13** | |
+
+| Part | Type | Quantity | Unit price (USD) | Line total (USD) | Link | Vendor | Funding | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Arduino Nano ESP32 | Part | 1 | 0.00 | 0.00 | | | Already own | On hand |
+| TB6612FNG dual motor driver | Part | 1 | 0.00 | 0.00 | | | Already own | On hand |
+| Custom 2-layer carrier PCB (5 pcs 77 x 106 mm) | PCB | 1 | 8.00 | 5.30 | https://jlcpcb.com | JLCPCB | Grant | With coupons and cheaper shipping |
+| OCR 20PCS 2.54 mm 40-pin male/female headers | Part | 1 | 7.49 | 7.49 | https://www.amazon.com/clp/B01MQ48T2V?lv=shuf&channelId=-1 | Amazon | Grant | |
+| Yellow TT gearbox motors | Part | 4 | 0.00 | 0.00 | | | Already own | On hand |
+| TT motor L-brackets + M3 screws | Part | 4 | 0.00 | 0.00 | | | Already own | On hand |
+| Wheels (~65 mm) | Part | 4 | 0.00 | 0.00 | | | Already own | On hand |
+| 8x AA battery holder + power switch | Part | 1 | 0.00 | 0.00 | | | Already own | On hand |
+| MusRock 6Pcs LM393 slot speed sensor modules | Part | 1 | 8.37 | 8.37 | https://www.amazon.com/clp/B0GXF5SLBJ?lv=shuf&channelId=-1 | Amazon | Grant | |
+| Kiro&Seeu 0.96 in 128x64 SSD1306 I2C OLED | Part | 1 | 11.99 | 11.99 | https://www.amazon.com/clp/B099KQMBZ2?lv=shuf&channelId=-1 | Amazon | Grant | |
+| Teyleten Robot KY-023 XY joystick module (5 pcs) | Part | 1 | 9.99 | 9.99 | https://www.amazon.com/clp/B0CPFDKWZF?lv=shuf&channelId=-1 | Amazon | Grant | |
+| LIDUOLE 245Pcs momentary tactile push button kit | Part | 1 | 9.99 | 9.99 | https://www.amazon.com/clp/B0H6PMFBVD?lv=shuf&channelId=-1 | Amazon | Grant | |
+| Wood baseplate + VEX V5 front bottle pusher | Part | 1 | 0.00 | 0.00 | | | Already own | On hand |
+| Disc Encoders | Part | 1 | 6.97 | 6.97 | https://www.amazon.com/dp/B0DZCMJ96S?plpRedirect=mhFallback&ref=clp_hp_h_pc | Amazon | Grant | |
+| **Total** | | | | **60.10** | | | | |
+
 
 
 
