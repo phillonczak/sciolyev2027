@@ -52,4 +52,10 @@ https://cad.onshape.com/documents/4c4a1247ca5f83708387f046/w/a2a80279b00ee730818
 
 
 
+## AI Disclosure
+
+I did use AI to guide me and troubleshoot errors but everything in here was created orignially by me, I just used ai to help me when I was stuck.
+
+
+
 
